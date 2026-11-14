@@ -1,0 +1,2 @@
+Welcome to the aeroware-os-vista-1.0 wiki!
+we are so happy to see you i am extremly sorry but aeroware os vista 1.0 will be delayed un til december 3 because of the claude outage tht happened for more ifo visit : https://www.moneycontrol.com/technology/claude-down-users-report-login-issues-and-service-disruptions-affecting-claude-ai-and-claude-code-article-14079689.html thank you !
